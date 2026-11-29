@@ -14,20 +14,8 @@ Status: stable, 1.0.0. Type names and column lengths are covered by the 1.x prom
 
 ## Install
 
-Register the GitHub repositories (until the packages are on Packagist):
-
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base-doctrine" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-gs1" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-gs1-doctrine" }
-    ],
-    "require": {
-        "msstc4php/vo-gs1-doctrine": "^1.0"
-    }
-}
+```bash
+composer require msstc4php/vo-gs1-doctrine:^1.0
 ```
 
 Runtime requirements: `msstc4php/vo-gs1 ^1.0`, `msstc4php/vo-base-doctrine ^1.3`; `doctrine/dbal` (ORM) or

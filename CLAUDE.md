@@ -13,7 +13,7 @@ UDI, marking codes). Built on the abstract types of `msstc4php/vo-base-doctrine`
 Local install against the sibling checkouts (`../vo-base`, `../vo-base-doctrine`, `../vo-gs1`):
 `COMPOSER=composer-local.json composer update --ignore-platform-req=php`. In CI the install is `composer-ci.json`.
 
-`composer-local.json` is gitignored. Create it from `composer-ci.json`: replace the three VCS repositories with path
+`composer-local.json` is gitignored. Create it from `composer-ci.json`: copy the file and add a `repositories` array with path
 repositories (`{"type": "path", "url": "../vo-base", "options": {"symlink": true}}`, same for `../vo-base-doctrine` and
 `../vo-gs1`) and require `msstc4php/vo-base-doctrine` as `dev-main as 1.3.0`, `msstc4php/vo-base` as
 `dev-main as 1.4.0` and `msstc4php/vo-gs1` as `dev-main as 1.0.0`.
